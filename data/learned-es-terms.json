@@ -2224,5 +2224,61 @@
     "category": "acronym",
     "addedBy": "weekly-scan",
     "addedOn": "2026-11-16"
+  },
+  {
+    "find": "UMP",
+    "replace": "u eme pe",
+    "category": "acronym",
+    "addedBy": "weekly-scan",
+    "addedOn": "2026-11-30"
+  },
+  {
+    "find": "TBS",
+    "replace": "te be ese",
+    "category": "acronym",
+    "addedBy": "weekly-scan",
+    "addedOn": "2026-11-30"
+  },
+  {
+    "find": "DCR",
+    "replace": "de ce erre",
+    "category": "acronym",
+    "addedBy": "weekly-scan",
+    "addedOn": "2026-11-30"
+  },
+  {
+    "find": "CCCP",
+    "replace": "ce ce ce pe",
+    "category": "acronym",
+    "addedBy": "weekly-scan",
+    "addedOn": "2026-11-30"
+  },
+  {
+    "find": "IAA",
+    "replace": "i a a",
+    "category": "acronym",
+    "addedBy": "weekly-scan",
+    "addedOn": "2026-11-30"
+  },
+  {
+    "find": "PFAS",
+    "replace": "pe efe a ese",
+    "category": "acronym",
+    "addedBy": "weekly-scan",
+    "addedOn": "2026-11-30"
+  },
+  {
+    "find": "CRF",
+    "replace": "ce erre efe",
+    "category": "acronym",
+    "addedBy": "weekly-scan",
+    "addedOn": "2026-11-30"
+  },
+  {
+    "find": "MMSE",
+    "replace": "eme eme ese e",
+    "category": "acronym",
+    "addedBy": "weekly-scan",
+    "addedOn": "2026-11-30"
   }
 ]
