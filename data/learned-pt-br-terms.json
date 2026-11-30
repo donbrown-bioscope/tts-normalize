@@ -1265,5 +1265,75 @@
     "category": "acronym",
     "addedBy": "weekly-scan",
     "addedOn": "2026-11-16"
+  },
+  {
+    "find": "UMP",
+    "replace": "U M P",
+    "category": "acronym",
+    "addedBy": "weekly-scan",
+    "addedOn": "2026-11-30"
+  },
+  {
+    "find": "IAA",
+    "replace": "I A A",
+    "category": "acronym",
+    "addedBy": "weekly-scan",
+    "addedOn": "2026-11-30"
+  },
+  {
+    "find": "TBS",
+    "replace": "T B S",
+    "category": "acronym",
+    "addedBy": "weekly-scan",
+    "addedOn": "2026-11-30"
+  },
+  {
+    "find": "pTau217",
+    "replace": "P tau duzentos e dezessete",
+    "category": "fixedToken",
+    "addedBy": "weekly-scan",
+    "addedOn": "2026-11-30"
+  },
+  {
+    "find": "HRV",
+    "replace": "H R V",
+    "category": "acronym",
+    "addedBy": "weekly-scan",
+    "addedOn": "2026-11-30"
+  },
+  {
+    "find": "tau217",
+    "replace": "tau duzentos e dezessete",
+    "category": "fixedToken",
+    "addedBy": "weekly-scan",
+    "addedOn": "2026-11-30"
+  },
+  {
+    "find": "GFAP",
+    "replace": "G F A P",
+    "category": "acronym",
+    "addedBy": "weekly-scan",
+    "addedOn": "2026-11-30"
+  },
+  {
+    "find": "CCCP",
+    "replace": "C C C P",
+    "category": "acronym",
+    "addedBy": "weekly-scan",
+    "addedOn": "2026-11-30"
+  },
+  {
+    "find": "PFAS",
+    "replace": "P F A S",
+    "category": "acronym",
+    "addedBy": "weekly-scan",
+    "addedOn": "2026-11-30"
+  },
+  {
+    "find": "CRF",
+    "replace": "C R F",
+    "category": "acronym",
+    "addedBy": "weekly-scan",
+    "addedOn": "2026-11-30"
   }
 ]
