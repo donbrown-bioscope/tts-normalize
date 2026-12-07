@@ -1419,5 +1419,61 @@
     "category": "acronym",
     "addedBy": "weekly-scan",
     "addedOn": "2026-11-30"
+  },
+  {
+    "find": "LCA",
+    "replace": "L C A",
+    "category": "acronym",
+    "addedBy": "weekly-scan",
+    "addedOn": "2026-12-07"
+  },
+  {
+    "find": "m6A",
+    "replace": "m six A",
+    "category": "fixedToken",
+    "addedBy": "weekly-scan",
+    "addedOn": "2026-12-07"
+  },
+  {
+    "find": "H2S",
+    "replace": "H deux S",
+    "category": "fixedToken",
+    "addedBy": "weekly-scan",
+    "addedOn": "2026-12-07"
+  },
+  {
+    "find": "TULSA",
+    "replace": "Toulsa",
+    "category": "acronym",
+    "addedBy": "weekly-scan",
+    "addedOn": "2026-12-07"
+  },
+  {
+    "find": "DHEA-S",
+    "replace": "D H E A S",
+    "category": "acronym",
+    "addedBy": "weekly-scan",
+    "addedOn": "2026-12-07"
+  },
+  {
+    "find": "CSE",
+    "replace": "C S E",
+    "category": "acronym",
+    "addedBy": "weekly-scan",
+    "addedOn": "2026-12-07"
+  },
+  {
+    "find": "OSKM",
+    "replace": "O S K M",
+    "category": "acronym",
+    "addedBy": "weekly-scan",
+    "addedOn": "2026-12-07"
+  },
+  {
+    "find": "FLS",
+    "replace": "F L S",
+    "category": "acronym",
+    "addedBy": "weekly-scan",
+    "addedOn": "2026-12-07"
   }
 ]
