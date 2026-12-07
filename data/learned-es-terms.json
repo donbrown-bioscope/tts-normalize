@@ -2280,5 +2280,47 @@
     "category": "acronym",
     "addedBy": "weekly-scan",
     "addedOn": "2026-11-30"
+  },
+  {
+    "find": "LCA",
+    "replace": "ele ce a",
+    "category": "acronym",
+    "addedBy": "weekly-scan",
+    "addedOn": "2026-12-07"
+  },
+  {
+    "find": "m6A",
+    "replace": "eme seis a",
+    "category": "acronym",
+    "addedBy": "weekly-scan",
+    "addedOn": "2026-12-07"
+  },
+  {
+    "find": "THM",
+    "replace": "te hache eme",
+    "category": "acronym",
+    "addedBy": "weekly-scan",
+    "addedOn": "2026-12-07"
+  },
+  {
+    "find": "H2S",
+    "replace": "hache dos ese",
+    "category": "acronym",
+    "addedBy": "weekly-scan",
+    "addedOn": "2026-12-07"
+  },
+  {
+    "find": "GAHT",
+    "replace": "ge a hache te",
+    "category": "acronym",
+    "addedBy": "weekly-scan",
+    "addedOn": "2026-12-07"
+  },
+  {
+    "find": "CSE",
+    "replace": "ce ese e",
+    "category": "acronym",
+    "addedBy": "weekly-scan",
+    "addedOn": "2026-12-07"
   }
 ]
