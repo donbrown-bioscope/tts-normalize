@@ -1979,5 +1979,61 @@
     "category": "acronym",
     "addedBy": "weekly-scan",
     "addedOn": "2026-12-07"
+  },
+  {
+    "find": "TTV",
+    "replace": "ti ti vu",
+    "category": "acronym",
+    "addedBy": "weekly-scan",
+    "addedOn": "2026-12-28"
+  },
+  {
+    "find": "ABI",
+    "replace": "a bi i",
+    "category": "acronym",
+    "addedBy": "weekly-scan",
+    "addedOn": "2026-12-28"
+  },
+  {
+    "find": "LSW",
+    "replace": "elle esse doppia vu",
+    "category": "acronym",
+    "addedBy": "weekly-scan",
+    "addedOn": "2026-12-28"
+  },
+  {
+    "find": "ANC",
+    "replace": "a enne ci",
+    "category": "acronym",
+    "addedBy": "weekly-scan",
+    "addedOn": "2026-12-28"
+  },
+  {
+    "find": "A3907",
+    "replace": "a trentanove zero sette",
+    "category": "fixedToken",
+    "addedBy": "weekly-scan",
+    "addedOn": "2026-12-28"
+  },
+  {
+    "find": "BMVC-8C3O",
+    "replace": "bi emme vu ci, otto ci tre o",
+    "category": "fixedToken",
+    "addedBy": "weekly-scan",
+    "addedOn": "2026-12-28"
+  },
+  {
+    "find": "VO2max",
+    "replace": "vu o due max",
+    "category": "fixedToken",
+    "addedBy": "weekly-scan",
+    "addedOn": "2026-12-28"
+  },
+  {
+    "find": "PAD",
+    "replace": "pi a di",
+    "category": "acronym",
+    "addedBy": "weekly-scan",
+    "addedOn": "2026-12-28"
   }
 ]
