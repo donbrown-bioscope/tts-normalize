@@ -1335,5 +1335,61 @@
     "category": "acronym",
     "addedBy": "weekly-scan",
     "addedOn": "2026-11-30"
+  },
+  {
+    "find": "TTV",
+    "replace": "T T V",
+    "category": "acronym",
+    "addedBy": "weekly-scan",
+    "addedOn": "2026-12-28"
+  },
+  {
+    "find": "ITB",
+    "replace": "I T B",
+    "category": "acronym",
+    "addedBy": "weekly-scan",
+    "addedOn": "2026-12-28"
+  },
+  {
+    "find": "APP",
+    "replace": "A P P",
+    "category": "acronym",
+    "addedBy": "weekly-scan",
+    "addedOn": "2026-12-28"
+  },
+  {
+    "find": "VEGF",
+    "replace": "V E G F",
+    "category": "acronym",
+    "addedBy": "weekly-scan",
+    "addedOn": "2026-12-28"
+  },
+  {
+    "find": "BCL",
+    "replace": "B C L",
+    "category": "acronym",
+    "addedBy": "weekly-scan",
+    "addedOn": "2026-12-28"
+  },
+  {
+    "find": "BMJ",
+    "replace": "B M J",
+    "category": "acronym",
+    "addedBy": "weekly-scan",
+    "addedOn": "2026-12-28"
+  },
+  {
+    "find": "LSW",
+    "replace": "L S W",
+    "category": "acronym",
+    "addedBy": "weekly-scan",
+    "addedOn": "2026-12-28"
+  },
+  {
+    "find": "PHD",
+    "replace": "P H D",
+    "category": "acronym",
+    "addedBy": "weekly-scan",
+    "addedOn": "2026-12-28"
   }
 ]
