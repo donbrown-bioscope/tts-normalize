@@ -1475,5 +1475,61 @@
     "category": "acronym",
     "addedBy": "weekly-scan",
     "addedOn": "2026-12-07"
+  },
+  {
+    "find": "TTV",
+    "replace": "T T V",
+    "category": "acronym",
+    "addedBy": "weekly-scan",
+    "addedOn": "2026-12-28"
+  },
+  {
+    "find": "LCAS",
+    "replace": "L C A S",
+    "category": "acronym",
+    "addedBy": "weekly-scan",
+    "addedOn": "2026-12-28"
+  },
+  {
+    "find": "VEGF",
+    "replace": "V E G F",
+    "category": "acronym",
+    "addedBy": "weekly-scan",
+    "addedOn": "2026-12-28"
+  },
+  {
+    "find": "LSW",
+    "replace": "L S W",
+    "category": "acronym",
+    "addedBy": "weekly-scan",
+    "addedOn": "2026-12-28"
+  },
+  {
+    "find": "ANC",
+    "replace": "A N C",
+    "category": "acronym",
+    "addedBy": "weekly-scan",
+    "addedOn": "2026-12-28"
+  },
+  {
+    "find": "CSP",
+    "replace": "C S P",
+    "category": "acronym",
+    "addedBy": "weekly-scan",
+    "addedOn": "2026-12-28"
+  },
+  {
+    "find": "A3907",
+    "replace": "A trente-neuf zéro sept",
+    "category": "fixedToken",
+    "addedBy": "weekly-scan",
+    "addedOn": "2026-12-28"
+  },
+  {
+    "find": "BMVC-8C3O",
+    "replace": "B M V C huit C trois O",
+    "category": "fixedToken",
+    "addedBy": "weekly-scan",
+    "addedOn": "2026-12-28"
   }
 ]
